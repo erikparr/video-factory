@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Storage
+storage/uploads/*
+storage/temp/*
+storage/outputs/*
+!storage/uploads/.gitkeep
+!storage/temp/.gitkeep
+!storage/outputs/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
